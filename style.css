@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*define o design do conteúdo principal e background*/
+body {
+  font-family: "Cascadia Code", sans-serif;
+  background: linear-gradient(135deg, #ff82c3, #ffc857, #9b5de5);
+  color: #b82793;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Lateral */
+aside {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  text-align: center;
+  flex: 1;
+}
+/*formatação da imagem*/
+aside img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #b82793;
+}
+/* define cor e fonte do h2 (nome)*/
+aside h2 {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 28px;
+  color: #b82793;
+}
+/* define cor e fonte do p (engenharia de software)*/
+aside p {
+  font-size: 14px;
+  color: #b82793;
+  margin-top: 8px;
+}
+
+/* Conteúdo */
+main {
+  flex: 3;
+  padding: 30px;
+}
+
+/* Menu */
+nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+nav li {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #b82793;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+nav li:hover,
+nav li.active {
+  background: #ff82c3;
+}
+
+/* Seções */
+.sessao {
+  display: none;
+  background: rgba(255,255,255,0.6);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.sessao.active {
+  display: block;
+}
+
+/* Estilo específico da seção Portfólio */
+#portfolio ul {
+  list-style: none;   
+  padding: 0;         
+}
+
+#portfolio li {
+  margin-bottom: 10px; 
+}
+
+#portfolio a {
+  color: #d26fa5;  
+  text-decoration: none; 
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#portfolio a:hover {
+  text-decoration: underline; 
+  color: #b82793;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+form button {
+  background: #ff82c3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #d26fa5;
+}

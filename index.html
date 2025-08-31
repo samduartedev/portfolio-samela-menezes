@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Samela Menezes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Lateral com nome e foto -->
+    <aside>
+      <!-- anexo da foto que está na pasta img -->
+      <img src="images/foto.jpg" alt="Foto de perfil da Samela" class="foto-perfil">
+      <h2>Samela <br>Menezes</h2>
+      <p>Engenharia de Software</p>
+    </aside>
+
+    <main>
+      <!-- Menu de navegação -->
+      <nav>
+        <ul>
+          <li data-section="sobre">Sobre Mim</li>
+          <li data-section="formacao">Formação</li>
+          <li data-section="portfolio">Portfólio</li>
+          <li data-section="contato">Contato</li>
+        </ul>
+      </nav>
+
+      <!-- Seção "Sobre mim" -->
+      <section id="sobre" class="sessao active">
+        <h1>Sobre mim</h1>
+        <br>
+        <p>Olá, me chamo Samela. Nasci em Manaus, tenho 24 anos, sou estudante e entusiasta de tecnologia. 
+        O que mais gosto de fazer é viajar, mas também jogar videogame, ir a shows e ouvir Taylor Swift.</p>
+      </section>
+
+      <!-- Seção "Formação" -->
+      <section id="formacao" class="sessao">
+        <h1>Formação</h1>
+        <br>
+        <p>Sou formada em psicologia e atualmente cursando engenharia de software na Uninter. 
+        Falo português nativo e inglês avançado.</p>
+      </section>
+
+      <!-- Seção "Portfólio" -->
+      <section id="portfolio" class="sessao">
+        <h1>Portfólio</h1>
+        <br>
+        <p>Aqui você encontra alguns links de projetos que tenho:</p>
+        <ul>
+          <br>
+          <li><a href="https://github.com/samduartedev/API-USER" target="_blank">API Javascript</a></li>
+          <li><a href="https://github.com/samduartedev/curso-logica-java-dev-dojo" target="_blank">Lógica com Java</a></li>
+          <li><a href="https://github.com/samduartedev/bootcamp-java-matera" target="_blank">bootcamp Java</a></li>
+        </ul>
+      </section>
+      <!-- Seção "Contato" -->
+      <section id="contato" class="sessao">
+        <h1>Contato</h1>
+        <br>
+        <form>
+          <label>Nome</label>
+          <input type="text" required>
+
+          <label>Email</label>
+          <input type="email" required>
+
+          <label>Mensagem</label>
+          <textarea required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
